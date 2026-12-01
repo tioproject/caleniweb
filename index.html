@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Caleni | Ciencia a la medida de tu raíz</title>
+  <meta name="description" content="Ciencia a la medida de tu raíz. Tu cabello tiene necesidad, Caleni tiene soluciones. Cintillos detectores de daño capilar (escala 1–5), peine micro-dosificador y sérums botánicos." />
+  <link rel="icon" type="image/jpeg" href="assets/logo.jpeg" />
+
+  <!-- Tipografías Google Fonts: Cormorant Garamond + Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Iconos Lucide -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- Barra Superior -->
+  <div class="top-banner">
+    <p id="motivational-ticker">✨ Ciencia a la medida de tu raíz. Tu cabello tiene necesidad, Caleni tiene soluciones • Código: <strong>CALENI15</strong></p>
+  </div>
+
+  <!-- Navegación Principal -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#" class="brand-logo" aria-label="Caleni Inicio">
+        <img src="assets/logo.jpeg" alt="Caleni - Ciencia a la medida de tu raíz" class="brand-logo-img" />
+      </a>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="#como-funciona">Cómo Funciona</a>
+        <a href="#diagnostico">Cintillos 1–5</a>
+        <a href="#productos">Tienda</a>
+        <a href="#nosotros">Misión y Visión</a>
+        <a href="#asesoria">Asesoría</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="cart-btn" id="open-cart-btn" aria-label="Abrir carrito">
+          <i data-lucide="shopping-bag"></i>
+          <span class="cart-badge" id="cart-count">0</span>
+        </button>
+        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Menú">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="pill-tag">DIAGNÓSTICO CAPILAR EN CASA</span>
+        <h1>Ciencia a la medida de tu raíz.</h1>
+        <p class="hero-slogan">Tu cabello tiene necesidad, Caleni tiene soluciones.</p>
+        <p class="hero-subtitle">
+          Evalúa el estado real de tu fibra antes de aplicar cualquier tratamiento. Nuestros <strong>cintillos detectores de daño</strong> revelan en 5 segundos tu nivel de desgaste (escala del 1 al 5), complementados por el peine micro-dosificador y sérums botánicos de aplicación semanal.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#productos" class="btn btn-primary">Ver Kits y Productos</a>
+          <a href="#diagnostico" class="btn btn-outline">Interpretar Cintillo 1–5</a>
+        </div>
+
+        <div class="hero-features">
+          <div class="h-feat">
+            <i data-lucide="scan-line"></i>
+            <span>Lectura en 5 segundos</span>
+          </div>
+          <div class="h-feat">
+            <i data-lucide="droplets"></i>
+            <span>Aplicación directa a raíz</span>
+          </div>
+          <div class="h-feat">
+            <i data-lucide="calendar-check"></i>
+            <span>Uso máx. 1–2 veces/sem.</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="image-frame">
+          <img
+            src="assets/kit.jpeg"
+            alt="Kit de Cuidado Capilar Caleni con cintillos de diagnóstico, sérum botánico y peine micro-dosificador"
+          />
+          <div class="floating-quote">
+            <span>“El secreto está en el diagnóstico”</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Frase Intermedia -->
+  <section class="quote-strip">
+    <div class="container">
+      <blockquote>
+        “Medir el daño de tu cabello antes de tratarlo evita saturar tu raíz y te permite comprobar resultados reales cada 15 días.”
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- Manual Instructivo -->
+  <section class="section manual-section" id="como-funciona">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">MANUAL INSTRUCTIVO</span>
+        <h2>Tres pasos para una rutina con criterio</h2>
+        <p>Primero diagnosticas con los cintillos detectores; luego aplicas el tratamiento complementario en la dosis justa.</p>
+      </div>
+
+      <div class="steps-grid">
+        <!-- Paso 1 -->
+        <div class="step-card step-card-featured">
+          <div class="step-number">01</div>
+          <div class="step-icon"><i data-lucide="scan-line"></i></div>
+          <h3>Mide con el Cintillo Detector</h3>
+          <p>Coloca un mechón limpio (de puntas a raíz) sobre la zona reactiva y <strong>presiona firmemente durante 5 segundos</strong>. El cintillo identifica exclusivamente si hay daño capilar mediante 5 tonalidades: del tono más claro (1 • Sano) al más oscuro (5 • Daño severo).</p>
+          <span class="step-tip">Innovación principal • Prueba de 5 seg.</span>
+        </div>
+
+        <!-- Paso 2 -->
+        <div class="step-card">
+          <div class="step-number">02</div>
+          <div class="step-icon"><i data-lucide="droplets"></i></div>
+          <h3>Dosifica con Peine y Sérum</h3>
+          <p>Vierte el sérum en el depósito del peine micro-dosificador y deslízalo para llevar los activos directo al folículo sin desperdicio. <strong>Úsalo únicamente 1 o 2 veces por semana como máximo</strong> (no es de uso diario) para nutrir sin sobrecargar.</p>
+          <span class="step-tip">Tratamiento semanal • Máx. 1–2 veces/sem.</span>
+        </div>
+
+        <!-- Paso 3 -->
+        <div class="step-card">
+          <div class="step-number">03</div>
+          <div class="step-icon"><i data-lucide="trending-up"></i></div>
+          <h3>Verifica tu Avance Quincenal</h3>
+          <p>Cada 15 días repite la prueba con un cintillo nuevo y anota la fecha y zona evaluada al reverso. Así comprobarás visualmente cómo la tonalidad se aclara hacia los niveles saludables.</p>
+          <span class="step-tip">Control cada 15 días</span>
+        </div>
+      </div>
+
+      <div class="manual-notice">
+        <i data-lucide="info"></i>
+        <p>
+          <strong>Alcance del diagnóstico:</strong> Los cintillos Caleni detectan únicamente el <strong>nivel de daño estructural del cabello</strong> (escala 1–5). No diagnostican caspa ni afecciones médicas del cuero cabelludo; elige el sérum complementario (Anticaída o Purificante Anticaspa) según tu necesidad puntual.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Simulador Interactivo + Guía Visual de la Tira Detectora -->
+  <section class="section diagnostic-section" id="diagnostico">
+    <div class="container">
+      <div class="diagnostic-box">
+        <div class="diag-visual-guide">
+          <span class="section-kicker">ESCALA CROMÁTICA 1 AL 5</span>
+          <h2>Interpreta tu cintillo detector</h2>
+          <p>Compara el color obtenido en la zona de prueba con la leyenda impresa al reverso de tu cintillo Caleni:</p>
+
+          <div class="strip-reference-img">
+            <img src="assets/tira detectora.jpeg" alt="Parte delantera y trasera de la Tira Detectora de Daño Capilar Caleni" />
+          </div>
+        </div>
+
+        <div class="diag-interactive-panel">
+          <label class="selector-label">Toca el nivel (1 al 5) que marcó tu cintillo:</label>
+          <div class="strip-selector" role="group" aria-label="Escala de daño del 1 al 5">
+            <button class="strip-btn active" data-level="1" style="--strip-color: #6B7B3A;">
+              <span class="lvl-num">1</span>
+              <span class="lvl-label">Sano</span>
+            </button>
+            <button class="strip-btn" data-level="2" style="--strip-color: #D9B773;">
+              <span class="lvl-num">2</span>
+              <span class="lvl-label">Leve</span>
+            </button>
+            <button class="strip-btn" data-level="3" style="--strip-color: #BA8745;">
+              <span class="lvl-num">3</span>
+              <span class="lvl-label">Moderado</span>
+            </button>
+            <button class="strip-btn" data-level="4" style="--strip-color: #825327;">
+              <span class="lvl-num">4</span>
+              <span class="lvl-label">Alto</span>
+            </button>
+            <button class="strip-btn" data-level="5" style="--strip-color: #4D2E14;">
+              <span class="lvl-num">5</span>
+              <span class="lvl-label">Severo</span>
+            </button>
+          </div>
+
+          <div class="diag-result-card" id="diag-result">
+            <div class="result-header">
+              <span class="result-badge" id="res-badge">Nivel 1 • Tono Claro (Sano)</span>
+              <h3 id="res-title">Fibra Capilar Saludable</h3>
+            </div>
+            <p id="res-desc">Tu cintillo muestra la tonalidad más clara de la escala: la cutícula del cabello se mantiene íntegra y sin desgaste detectable.</p>
+            <div class="result-recommendation">
+              <strong>Pauta Caleni (Máx. 1–2 veces/semana):</strong>
+              <span id="res-rec">Aplica el sérum con el peine micro-dosificador 1 vez por semana como mantenimiento preventivo. No requiere uso diario.</span>
+            </div>
+            <a href="#productos" class="btn btn-primary btn-sm">Elegir Kit Caleni</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Catálogo Unificado (Kits Principales + Venta por Unidad) -->
+  <section class="section products-section" id="productos">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">TIENDA OFICIAL</span>
+        <h2>Kits Completos y Venta por Unidad</h2>
+        <p>Comienza con nuestro <strong>Kit Caleni Completo</strong> (cintillos detectores + peine + sérum con ahorro incluido) o repón cada pieza por unidad.</p>
+      </div>
+
+      <div class="filter-tabs">
+        <button class="filter-btn active" data-filter="all">Todos (6)</button>
+        <button class="filter-btn" data-filter="kits">Kits Completos (Principal)</button>
+        <button class="filter-btn" data-filter="cintillos">Cintillos Detectores</button>
+        <button class="filter-btn" data-filter="complementos">Peine y Sérums (Unidad)</button>
+      </div>
+
+      <div class="products-grid" id="products-grid">
+        <!-- Renderizado unificado desde js/app.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Experiencias Reales -->
+  <section class="section testimonials-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">EXPERIENCIAS REALES</span>
+        <h2>Seguimiento medible cada 15 días</h2>
+      </div>
+
+      <div class="testimonials-grid">
+        <article class="testimonial-card">
+          <div class="t-progress">Nivel 4 → Nivel 2 en 6 semanas</div>
+          <p>“Con el cintillo confirmé nivel 4 de daño tras decolorarme. Empecé a usar el peine con sérum dos veces por semana y en mi tercer control quincenal ya bajé a nivel 2.”</p>
+          <div class="t-author">
+            <strong>Valeria M.</strong>
+            <span>Lima • Kit Caleni Fortalecimiento</span>
+          </div>
+        </article>
+
+        <article class="testimonial-card">
+          <div class="t-progress">Nivel 3 → Nivel 1 en 4 semanas</div>
+          <p>“Agradezco que no sea un producto de uso diario porque no engrasa la raíz. El peine dosifica justo donde hace falta y ver aclarar el cintillo te da seguridad de que funciona.”</p>
+          <div class="t-author">
+            <strong>Andrea R.</strong>
+            <span>Arequipa • Kit Caleni Purificación</span>
+          </div>
+        </article>
+
+        <article class="testimonial-card">
+          <div class="t-progress">Reposición por unidad</div>
+          <p>“Terminé las tiras de mi primer kit y pedí el pack de 20 cintillos junto con un sérum de repuesto. La prueba de 5 segundos ya es parte fija de mi cuidado quincenal.”</p>
+          <div class="t-author">
+            <strong>Sofía C.</strong>
+            <span>Trujillo • Cliente recurrente</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Misión, Visión y Compromiso -->
+  <section class="section about-section" id="nosotros">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">NUESTRA ESENCIA</span>
+        <h2>Ciencia botánica con propósito</h2>
+      </div>
+
+      <div class="mv-grid">
+        <div class="mv-card">
+          <div class="mv-icon"><i data-lucide="compass"></i></div>
+          <h3>Nuestra Misión</h3>
+          <p>Acercar el diagnóstico capilar objetivo mediante nuestros cintillos detectores y fórmulas botánicas de dosificación controlada, permitiendo evaluar y recuperar el cabello desde casa.</p>
+        </div>
+
+        <div class="mv-card">
+          <div class="mv-icon"><i data-lucide="eye"></i></div>
+          <h3>Nuestra Visión</h3>
+          <p>Consolidarnos en Latinoamérica como referente en cuidado capilar inteligente, reemplazando las rutinas genéricas por protocolos semanales medibles y respetuosos con la raíz.</p>
+        </div>
+
+        <div class="mv-card">
+          <div class="mv-icon"><i data-lucide="heart-handshake"></i></div>
+          <h3>Nuestro Compromiso</h3>
+          <p>Fórmulas libres de parabenos y siliconas pesadas, peine reutilizable de larga vida útil, lectura transparente del daño y acompañamiento directo cuando tu cabello necesita orientación.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Preguntas Frecuentes (FAQ) -->
+  <section class="section faq-section" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">PREGUNTAS FRECUENTES</span>
+        <h2>Resolvemos tus dudas sobre Caleni</h2>
+      </div>
+
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>¿Qué identifican exactamente los cintillos Caleni?</summary>
+          <p>Identifican exclusivamente el <strong>nivel de daño estructural del cabello</strong> tras presionar un mechón durante 5 segundos. Muestran 5 tonalidades: desde el tono más claro (Nivel 1: sano) hasta el más oscuro (Nivel 5: daño severo). No diagnostican caspa ni afecciones médicas.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>¿Por qué el sérum se aplica 1 o 2 veces por semana y no a diario?</summary>
+          <p>Nuestros sérums son concentrados botánicos diseñados para actuar directamente en la raíz mediante el peine micro-dosificador. Aplicarlos <strong>1 o 2 veces por semana como máximo</strong> permite nutrir el folículo sin saturarlo ni dejar residuos pesados.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>¿Cada cuánto tiempo debo usar un cintillo detector?</summary>
+          <p>Usa un cintillo antes de iniciar tu primer kit para conocer tu punto de partida y repite la prueba <strong>cada 15 días</strong> sobre cabello limpio y seco para registrar tu progreso.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>¿Puedo comprar solo los cintillos, el peine o el sérum?</summary>
+          <p>Sí. Nuestro producto estrella es el <strong>Kit Caleni Completo (S/ 89.00)</strong> porque reúne los tres elementos con precio preferencial, pero también vendemos por unidad el Pack de 20 Cintillos (S/ 28.00), el Peine Micro-Dosificador (S/ 35.00) y los Sérums de 30 ml (S/ 49.00).</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Asesoría Personalizada y Cupón -->
+  <section class="section advisory-section" id="asesoria">
+    <div class="container advisory-grid">
+      <div class="advisory-content">
+        <span class="section-kicker">ORIENTACIÓN DIRECTA</span>
+        <h2>¿Tu cabello presenta otra necesidad?</h2>
+        <p>Nuestros sérums complementarios están enfocados en <strong>caída de cabello</strong> y <strong>control de caspa</strong>. Si tu cintillo marcó daño severo o tienes sensibilidad extrema, dermatitis u otra condición particular, escríbenos y te orientamos.</p>
+
+        <form class="whatsapp-form" id="whatsapp-consult-form">
+          <div class="form-group">
+            <label for="user-name">Tu nombre</label>
+            <input type="text" id="user-name" placeholder="Ej. Camila" required />
+          </div>
+          <div class="form-group">
+            <label for="hair-issue">¿Qué marcó tu cintillo o qué notas en tu cabello?</label>
+            <textarea id="hair-issue" rows="3" placeholder="Ej. Mi cintillo marcó nivel 4 y tengo el cuero cabelludo sensible..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-whatsapp">
+            <i data-lucide="message-circle"></i> Consultar por WhatsApp
+          </button>
+        </form>
+      </div>
+
+      <div class="newsletter-card">
+        <span class="badge-gold">CLUB CALENI</span>
+        <h3>15% de descuento en tu primer Kit</h3>
+        <p>Suscríbete para recibir recordatorios de tu control quincenal con cintillos y acceder a promociones exclusivas.</p>
+
+        <form id="newsletter-form" class="newsletter-form">
+          <input type="email" id="newsletter-email" placeholder="tucorreo@ejemplo.com" required />
+          <button type="submit" class="btn btn-primary">Obtener código de descuento</button>
+        </form>
+
+        <div id="coupon-reveal" class="coupon-box" style="display: none;">
+          <p>Tu código de bienvenida Caleni es:</p>
+          <div class="coupon-code-display">
+            <span id="generated-coupon">CALENI15</span>
+            <button type="button" id="copy-coupon-btn" title="Copiar código">Copiar</button>
+          </div>
+          <small>Ingrésalo directamente en tu carrito de compras.</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <h3 class="footer-logo">Caleni</h3>
+        <p>Ciencia a la medida de tu raíz.<br>Tu cabello tiene necesidad, Caleni tiene soluciones.</p>
+        <div class="social-links">
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </a>
+          <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+            </svg>
+          </a>
+          <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <h4>Navegación</h4>
+        <a href="#como-funciona">Manual Instructivo</a>
+        <a href="#diagnostico">Cintillos Detectores 1–5</a>
+        <a href="#productos">Kits y Venta por Unidad</a>
+        <a href="#nosotros">Misión y Visión</a>
+        <a href="#faq">Preguntas Frecuentes</a>
+      </div>
+
+      <div class="footer-links">
+        <h4>Cupones Vigentes</h4>
+        <p><code>CALENI15</code> — 15% de descuento</p>
+        <p><code>RAIZ20</code> — S/ 20.00 en Kits (desde S/ 85)</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Caleni Cuidado Capilar. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Carrito Lateral Deslizable -->
+  <div class="cart-overlay" id="cart-overlay"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Carrito de compras">
+    <div class="cart-header">
+      <h3>Tu Carrito Caleni</h3>
+      <button id="close-cart-btn" class="close-btn" aria-label="Cerrar carrito">
+        <i data-lucide="x"></i>
+      </button>
+    </div>
+
+    <div class="cart-items" id="cart-items"></div>
+
+    <div class="cart-footer">
+      <div class="cart-coupon">
+        <input type="text" id="coupon-input" placeholder="Cupón (ej. CALENI15)" />
+        <button type="button" id="apply-coupon-btn">Aplicar</button>
+      </div>
+      <p id="coupon-feedback" class="coupon-feedback"></p>
+
+      <div class="cart-totals">
+        <div class="total-row">
+          <span>Subtotal:</span>
+          <span id="cart-subtotal">S/ 0.00</span>
+        </div>
+        <div class="total-row discount-row" id="discount-row" style="display: none;">
+          <span>Descuento:</span>
+          <span id="cart-discount">- S/ 0.00</span>
+        </div>
+        <div class="total-row grand-total">
+          <span>Total a pagar:</span>
+          <span id="cart-total">S/ 0.00</span>
+        </div>
+      </div>
+
+      <button class="btn btn-primary btn-block" id="checkout-whatsapp-btn">
+        <i data-lucide="send"></i> Pedir por WhatsApp
+      </button>
+    </div>
+  </aside>
+
+  <!-- Botón Flotante de WhatsApp -->
+  <a
+    href="https://wa.me/51912138703?text=Hola%20Caleni%2C%20quisiera%20recibir%20asesor%C3%ADa%20sobre%20los%20cintillos%20detectores%20y%20kits%20capilares."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="whatsapp-float"
+    aria-label="Contactar por WhatsApp"
+  >
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.473 1.332 4.986L2 22l5.184-1.359a9.927 9.927 0 0 0 4.847 1.258h.004c5.515 0 9.969-4.454 9.969-9.969A9.93 9.93 0 0 0 19.08 4.91 9.92 9.92 0 0 0 12.031 2zm5.822 14.285c-.246.691-1.434 1.324-1.992 1.406-.508.074-1.152.105-1.859-.117-.43-.137-.98-.32-1.684-.625-2.961-1.277-4.895-4.258-5.043-4.453-.148-.195-1.203-1.602-1.203-3.055 0-1.453.762-2.168 1.031-2.461.27-.293.59-.367.785-.367.195 0 .391.004.562.012.18.008.422-.07.66.504.246.59.836 2.039.91 2.188.074.148.121.32.023.516-.098.195-.148.316-.293.488-.148.172-.309.383-.441.516-.148.148-.301.309-.129.605.172.293.766 1.262 1.645 2.043 1.133 1.008 2.086 1.32 2.383 1.469.293.148.465.125.637-.074.172-.195.738-.859.934-1.152.195-.293.391-.246.66-.148.27.098 1.719.812 2.012.957.293.148.488.223.562.344.074.125.074.715-.172 1.406z"/>
+    </svg>
+  </a>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
